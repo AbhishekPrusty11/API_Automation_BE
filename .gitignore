@@ -1,0 +1,32 @@
+
+# Maven build files
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+logg.txt
+logging.txt
+
+# Environment variables and secrets
+.env
+config.properties
+configData.java
+loginData.json
+globalData.properties
+
+# Test reports
+test-output/
+allure-results/
+allure-report/
+
+# IDE files
+.idea/
+.vscode/
